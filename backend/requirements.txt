@@ -72,7 +72,7 @@ pymupdf==1.27.1
 pymupdf4llm==0.1.9
 python-dotenv==1.2.1
 python-jose==3.5.0
-python-multipart==0.0.22
+python-multipart==0.0.31
 pyyaml==6.0.3
 redis==7.1.1
 requests==2.32.5
