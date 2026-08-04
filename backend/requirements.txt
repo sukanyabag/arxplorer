@@ -5,7 +5,7 @@ bcrypt==5.0.0
 boto3==1.42.52
 botocore==1.42.52
 cohere==5.20.6
-cryptography==46.0.5
+cryptography==50.0.0
 email-validator==2.3.0
 fastapi==0.129.0
 fastapi-cli==0.0.23
